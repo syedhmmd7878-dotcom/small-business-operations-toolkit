@@ -1,0 +1,7 @@
+date,employee,status,work_type,in_time,out_time,break_minutes
+2026-01-02,Staff A,present,office,09:10,18:00,60
+2026-01-03,Staff A,half_day,field,09:00,13:00,0
+2026-01-04,Staff A,absent,,,,
+2026-01-05,Staff A,leave,,,,
+2026-01-02,Staff B,present,field,09:00,17:45,45
+2026-02-02,Staff A,present,office,09:00,18:00,60

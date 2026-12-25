@@ -1,0 +1,7 @@
+date,sku,transaction_type,quantity,reference
+2026-01-01,SKU-A,opening,10.5,DEMO-01
+2026-01-03,SKU-A,receipt,2.25,DEMO-02
+2026-01-04,SKU-B,opening,5,DEMO-03
+2026-02-02,SKU-A,issue,1.25,DEMO-04
+2026-02-03,SKU-A,adjustment_in,0.5,DEMO-05
+2026-02-05,SKU-B,issue,2,DEMO-06

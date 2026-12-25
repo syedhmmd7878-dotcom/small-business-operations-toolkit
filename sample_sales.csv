@@ -1,0 +1,7 @@
+date,executive,customer_id,visit_status,sale_done,no_sale_reason
+2026-01-02,Rep A,C001,visited,no,No current requirement
+2026-01-03,Rep B,C002,visited,yes,
+2026-01-04,Rep A,C001,visited,no,Price concern
+2026-02-02,Rep B,C001,visited,yes,
+2026-02-03,Rep A,C003,not_visited,no,
+2026-02-05,Rep A,C004,visited,no,
